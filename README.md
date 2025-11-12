@@ -7,6 +7,7 @@ El objetivo fue actualizar una versión previa del sistema para incorporar persi
 ---
 
 💡 Descripción del proyecto
+
 Check-in Aula es una aplicación que permite registrar, visualizar y guardar automáticamente las inscripciones de estudiantes en un aula.
  El sistema almacena los datos en un archivo CSV, de forma que al reiniciar la aplicación los registros permanecen guardados.
 La interfaz gráfica fue rediseñada para ofrecer un aspecto más estético, claro y funcional, utilizando componentes Swing, una tabla de inscripciones y botones de acción.
@@ -14,7 +15,8 @@ La interfaz gráfica fue rediseñada para ofrecer un aspecto más estético, cla
 
 ---
 
-#⚙️ Funcionalidades principales
+⚙️ Funcionalidades principales
+
 ·	Registrar una nueva inscripción con:
 o	Nombre del estudiante
 o	Documento
@@ -30,6 +32,7 @@ o	Fecha y hora del registro
 
 ```
 🧩 Estructura del proyecto
+
 Check_in_aula/
 ├─ src/
 │  ├─ edu.cerp.checkin.model/
