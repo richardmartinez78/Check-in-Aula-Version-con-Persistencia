@@ -1,4 +1,5 @@
 🏫 Check-in Aula – Versión con Persistencia
+
 Este proyecto corresponde a la actividad “Check-in Aula – Versión con Persistencia”, desarrollada en Java.
 El objetivo fue actualizar una versión previa del sistema para incorporar persistencia de datos, manteniendo el funcionamiento tanto en modo consola como en modo gráfico (GUI).
 
@@ -13,16 +14,7 @@ La interfaz gráfica fue rediseñada para ofrecer un aspecto más estético, cla
 
 ---
 
-## ✅ Qué debe hacer (mínimo)
-
-* Registrar inscripciones (Nombre, Documento, Curso, Hora automática).
-* Listar todas y buscar por texto.
-* Mostrar un resumen básico por curso.
-* **Sin validaciones complejas** (flujo básico, se permiten duplicados).
-
----
-
-⚙️ Funcionalidades principales
+#⚙️ Funcionalidades principales
 ·	Registrar una nueva inscripción con:
 o	Nombre del estudiante
 o	Documento
@@ -91,6 +83,7 @@ Elegí el formato CSV (valores separados por |) porque es simple, práctico y cu
 ```
 
 🛠️ Requisitos técnicos
+
 ·	Java 17 o superior
 ·	IDE: IntelliJ IDEA (en este caso)
 ·	No requiere conexión a Internet
