@@ -1,0 +1,17 @@
+Archivos de la IDE (IntelliJ, Eclipse, etc.)
+
+*.iml
+.idea/
+.classpath
+.project
+.settings/
+
+Archivos de compilación
+
+/bin/
+/target/
+*.class
+
+Archivos de persistencia local
+
+/data/
