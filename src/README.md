@@ -1,10 +1,13 @@
 🏫 Check-in Aula – Versión con Persistencia
+
 Este proyecto corresponde a la actividad “Check-in Aula – Versión con Persistencia”, desarrollada en Java.
 El objetivo fue actualizar una versión previa del sistema para incorporar persistencia de datos, manteniendo el funcionamiento tanto en modo consola como en modo gráfico (GUI).
+
 💡 Descripción del proyecto
 Check-in Aula es una aplicación que permite registrar, visualizar y guardar automáticamente las inscripciones de estudiantes en un aula.
 El sistema almacena los datos en un archivo CSV, de forma que al reiniciar la aplicación los registros permanecen guardados.
 La interfaz gráfica fue rediseñada para ofrecer un aspecto más estético, claro y funcional, utilizando componentes Swing, una tabla de inscripciones y botones de acción.
+
 ⚙️ Funcionalidades principales
 ·	Registrar una nueva inscripción con:
 o	Nombre del estudiante
@@ -17,6 +20,7 @@ o	Fecha y hora del registro
 ·	Botones para registrar nuevas inscripciones y actualizar la tabla en tiempo real.
 ·	Interfaz con diseño limpio y responsivo en Swing.
 ·	No se implementó algoritmo para validación de documento.
+
 🧩 Estructura del proyecto
 Check_in_aula/
 ├─ src/
@@ -37,7 +41,9 @@ Check_in_aula/
 │  └─ SArchuviManager.java
 └─ README.md
 
+
 🖥️ Ejecución
+
 🔹 Modo Consola
 Permite realizar el registro y visualización desde la terminal.
 java -cp out edu.cerp.checkin.ui.App
@@ -56,14 +62,17 @@ Elegí el formato CSV (valores separados por |) porque es simple, práctico y cu
 ·	Fácil de revisar: al ser texto plano, se puede abrir en Notepad, Calc o Excel y ver todo lo que se guarda.
 ·	Sin librerías externas: se maneja solo con las clases estándar de Java (java.io y java.nio).
 ·	Cumple el requisito de persistencia: ofrece una solución clara, ligera y funcional para mantener los datos entre ejecuciones.
+
 🛠️ Requisitos técnicos
 ·	Java 17 o superior
 ·	IDE: IntelliJ IDEA (en este caso)
 ·	No requiere conexión a Internet
 ·	Compatible con Windows, Linux y macOS
+
 🧠 Reflexión final
 Este proyecto permitió afianzar el uso de estructuras de datos, programación orientada a objetos y métodos de persistencia en Java.
 Además, supuso la oportunidad de aplicar conceptos de diseño de interfaz (Swing) y separación lógica entre capas (model, logic, persistencia, ui, console).
 El resultado es un sistema completo, funcional y extensible, que combina lo aprendido sobre desarrollo de aplicaciones con interfaz gráfica y almacenamiento permanente de datos.
+
 📸 Evidencia de funcionamiento
 Video en Youtube, ejecución del sistema: https://youtu.be/wzfY46LIJ4Y
